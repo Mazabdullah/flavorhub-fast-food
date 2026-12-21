@@ -1,0 +1,33 @@
+<svg width="220" height="50" viewBox="0 0 220 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flameGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="60%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Icon: Flame + Burger Motif -->
+  <g transform="translate(6, 4)">
+    <!-- Flame / Crown -->
+    <path d="M22,38 C14,38 8,32 8,24 C8,14 18,10 22,2 C26,10 36,14 36,24 C36,32 30,38 22,38 Z" fill="url(#flameGrad)"/>
+    <!-- Burger Bun Line / Smile -->
+    <path d="M12,28 Q22,34 32,28" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="22" cy="18" r="3" fill="#ffffff"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="56" y="32" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Impact', sans-serif" 
+        font-size="28" 
+        font-weight="900" 
+        letter-spacing="-0.5">
+    <tspan fill="#ffffff">Flavor</tspan><tspan fill="#f59e0b">Hub</tspan><tspan fill="#dc2626">.</tspan>
+  </text>
+  <text x="58" y="44" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="8" 
+        font-weight="800" 
+        fill="#fcd34d" 
+        letter-spacing="2">FAST FOOD &amp; BURGERS</text>
+</svg>
